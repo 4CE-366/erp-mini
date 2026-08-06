@@ -1,0 +1,22 @@
+# Java / Spring
+backend/target/
+backend/.mvn/
+*.class
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Entornos
+.env
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
